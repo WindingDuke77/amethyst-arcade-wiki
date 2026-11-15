@@ -79,13 +79,13 @@ Anyone who had already used the Forge (opened a crate, or has a card in the bag 
 The board is split into [biomes](biomes.md). Each one ends at a gate tile, and your ball stops on the gate even if the roll had moves left.
 
 - Reaching a gate refuels your rolls: **11** at the first gate (more with Gate Greeter in the [meta tree](meta-tree.md)), then each gate gives 20% less than the one before. A die that averages more than 10.75 tiles a roll gets a little less, so a faster die does not refuel faster.
-- Each gate offers a choice of two roads. Each road has a free [perk card](gate-perks.md), leads into its own biome and has 3 to 5 event tiles before the next gate. From gate 2 on, a road can end at a [gate variant](roads.md#gate-variants). See [Roads and events](roads.md).
+- Each gate offers a choice of two roads. Each road has a free [perk card](gate-perks.md), leads into its own biome and has 3 to 5 event tiles (fewer on a short road into Small Town) before the next gate. From gate 2 on, a road can end at a [gate variant](roads.md#gate-variants). See [Roads and events](roads.md).
 - At the first gate you pick your [Spark source](gate-perks.md#spark-sources) before your road. On your very first run the game gives you **Steady Drip** instead, so that gate asks only for your road. From your second run you choose, and Daily Runs and challenges always let you choose.
 - **NEW ROADS** deals both roads again, perk cards included. You can redeal 2 times per run, at most once per gate. The Spark choice cannot be redealt.
 - **SKIP THE PERK** takes no perk, but you still pick a road and the gate still refuels your rolls.
 - A gate never deals a perk card you were shown at the gate before, whether you picked a card, skipped or redealt there. The only exception is late in a run when no other card is left.
 
-Biomes get longer as you go. After biome 3, each one is 125 tiles longer than the last. Each road also rolls its own length, from x0.8 to x1.25 of the usual (to the nearest 5 tiles), and its own event pay, from x0.8 to x1.25, so the two roads at a gate can differ. The road card shows both. Event pay scales what the road's events give, except rolls.
+Biomes get longer as you go. After biome 3, each one is 125 tiles longer than the last. Each road also rolls its own length, from x0.8 to x1.25 of the usual (to the nearest 5 tiles), except a road into Small Town, which is then cut to half of that, and its own event pay, from x0.8 to x1.25, so the two roads at a gate can differ. The road card shows both. Event pay scales what the road's events give, the same things depth scales (not rolls, card counts or a Jump's tiles).
 
 | Biome | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -107,6 +107,8 @@ The shop sells [upgrade cards](shop-upgrades.md) for points. Cards only last for
 - Haggler in the meta tree takes 10% off card prices per level.
 - A [Fidelity Card](forge.md) on your die takes 20% (up to 32.5%) more off card prices, never Refuel. With more than one, the best counts.
 - Refreshing the shop costs 30, 48, 77, 123, 197 and so on. Each refresh costs 1.6 times the last.
+- Turn on **BURN** at the right of the shop's header and a tap on a card pays its price without buying it. The slot shows **BURNT**, the card's price does not climb, and once every slot is bought or burnt the shop deals a new board. It is a cheap way past one card you do not want. Autopilot never burns.
+- The Flash Sale node marks 3 cards on every new board at 50% of their price, never a Refuel.
 
 ## Spark
 
@@ -114,7 +116,7 @@ Your Spark source charges the Spark meter as you play. When the meter fills, it 
 
 - A fill needs **44 Spark** and pays **2 rolls**.
 - Every payout makes the next fill cost 1 more, for the rest of the run.
-- Some limits no upgrade can pass: a source charges at most 5 Spark at a time, a fill never costs less than 39, and a fill never pays more than 3 rolls. The Surge and Ember [forge effects](forge.md) add their charge on top.
+- Some limits no upgrade can pass: a source charges at most 5 Spark at a time (6 with the Dynamo node), a fill never costs less than 39, and a fill never pays more than 3 rolls. The Surge and Ember [forge effects](forge.md) add their charge on top.
 
 ## Save and quit
 
@@ -133,7 +135,7 @@ Press the cog in a run to pause it, then **SAVE & QUIT** to go back to the main 
 - Before you start, pick your setup on five tabs. The page remembers your last setup.
     - **UPGRADES:** any [shop upgrade](shop-upgrades.md) your shop has dealt you, up to 10 copies of each (1 of a card that is one per run). For a card that picks a side, you choose the faces. Conductor needs a Spark source, which a run only picks at its first gate, so it is never given at the start.
     - **PERKS:** any [gate perk](gate-perks.md) you have found, filled on the wall or not. Common perks always count as found. A challenge's Limited perk joins once you have its Platinum medal.
-    - **DIE:** any [forge](forge.md) card you own, on your die or in your bag, on any face at any level from 1 to that effect's top level. **COPY MY DIE** copies your die and **LOADOUT** copies a saved [loadout](forge.md#loadouts). Sandbox levels never change your cards.
+    - **DIE:** any [forge](forge.md) card you own, on your die or in your bag, on any face at any level from 1 to 30. **COPY MY DIE** copies your die and **LOADOUT** copies a saved [loadout](forge.md#loadouts). Sandbox levels never change your cards.
     - **TREE:** every [meta tree](meta-tree.md) node you own, from 0 (off) up to the level you bought. **ALL MINE** sets every node to your level. Alchemist, Star Charter, Zodiac, Astrolabe, Nebula and Singularity only pay meta or Stardust, so they do nothing here.
     - **RULES:** the start biome (any biome you have reached, or **RANDOM** for the usual shuffled order), **NO ROLL LIMIT** or a set number of rolls from 1 to 999, and starting points of 0, 1K, 10K, 100K, 1M or 10M. The roll count is exact, so nodes that add rolls at the start do not change it. Starting points go on top of the points your tree starts you with.
 - In the run, the shop and gates deal like a normal run. Your [start grants](ascension-perks.md#start-grant-sockets) are not used, since you pick perks instead. No rolls are sold, so there are no roll packs and no OUT OF ROLLS offer.
@@ -151,9 +153,9 @@ The LEADERBOARD page shows the top 100 for **top scores** and **longest runs**, 
 - A run posts to the weekly boards only while the week it started is still on. Its score goes up when you finish it, save and quit, or leave the game.
 - Once Monday 00:00 UTC passes, a run that started the week before reaches no weekly board, whether it kept going or was continued from a save. The all time boards still count it.
 
-### Season 3
+### Season 4
 
-Every leaderboard started fresh for Season 3: top scores, longest runs, both weekly boards, every [challenge](challenges.md) board and the [challenge of the week](challenges.md#challenge-of-the-week). Your STATS page keeps your lifetime records. A run started before the reset still pays meta when you finish it, but it posts nothing to the new boards.
+Every leaderboard started fresh for Season 4: top scores, longest runs, both weekly boards, every [challenge](challenges.md) board and the [challenge of the week](challenges.md#challenge-of-the-week). Your STATS page keeps your lifetime records. A run started before the reset still pays meta when you finish it, but it posts nothing to the new boards.
 
 Season 2's top 100 get a prize on their first join of the new season: everyone in the top 100 of the all time top scores or longest runs when Season 2 ended, at the better of their two places. Each gets a title for good, the secret Season 2 dice and the prize below.
 
@@ -163,6 +165,17 @@ Season 2's top 100 get a prize on their first join of the new season: everyone i
 | #2 to #3 | S2 Top 3 | 6,000 Stardust |
 | #4 to #10 | S2 Top 10 | 4,000 Stardust |
 | #11 to #100 | S2 Top 100 | 2,000 meta |
+
+Stardust won before your first ascension is kept, and shows once you ascend.
+
+Season 3's top 100 get a prize on their first join of the new season: everyone in the top 100 of the all time top scores or longest runs when Season 3 ended, at the better of their two places. Each gets a title for good, the secret Season 3 dice and the prize below.
+
+| Place | Title | Prize |
+| --- | --- | --- |
+| #1 | S3 Champion | 10,000 Stardust |
+| #2 to #3 | S3 Top 3 | 6,000 Stardust |
+| #4 to #10 | S3 Top 10 | 4,000 Stardust |
+| #11 to #100 | S3 Top 100 | 2,000 meta |
 
 Stardust won before your first ascension is kept, and shows once you ascend.
 
@@ -195,9 +208,9 @@ What a score pays with an empty tree, no ascensions and no passes:
 
 ## Ascension
 
-Own every level of every meta tree node open to you and you can ascend, as many times as you like. Levels you [kept](#keeping-levels) count as owned. Ascending trades your tree and your banked meta for Stardust, and you climb the tree again from the start, less any levels you kept.
+Own every level of every meta tree node open to you (except Undertow, which is optional and never needed to ascend) and you can ascend, as many times as you like. Levels you [kept](#keeping-levels) count as owned. Ascending trades your tree and your banked meta for Stardust, and you climb the tree again from the start, less any levels you kept.
 
-Once you have ascended 5 times, every ascension after that also needs a fee banked first. It spends **13,000 banked meta** on top of the whole tree at 5 ascensions, and **3.6% more** each ascension after that, rounded to the nearest 100, with no cap (26,400 at 25 and 63,800 at 50). That meta pays no Stardust; meta you bank above it still does.
+Once you have ascended 5 times, every ascension after that also needs a fee banked first. It spends **13,000 banked meta** on top of the whole tree at 5 ascensions, and **3.6% more** each ascension after that, rounded to the nearest 100, up to **200,000** (26,400 at 25 and 63,800 at 50). That meta pays no Stardust; meta you bank above it still does.
 
 - Each of the first 5 ascensions gives you **50% more meta from every run** for good, up to **3.5x** at 5 ascensions. After that each ascension adds a little less than the one before, starting at **23% more** for your 6th and reaching **5.5x** at 25 ascensions and about **6.4x** at 50, with no cap. Every ascension also pays Stardust.
 - **Rebound:** from 10 ascensions on, the first **5 runs** after each ascension pay **x2 meta**, so climbing the tree again goes faster. It stacks with Double Meta, and a run you leave before the first roll gives its Rebound back.
@@ -227,9 +240,9 @@ What an ascension pays with every node open to you bought, the fee banked and no
 | 3 | 69,268 | - | 1,974 |
 | 4 | 81,218 | - | 2,169 |
 | 5 | 92,318 | 13,000 | 2,348 |
-| 10 | 109,418 | 15,500 | 3,627 |
-| 25 | 129,018 | 26,400 | 4,348 |
-| 50 | 169,018 | 63,800 | 6,179 |
+| 10 | 134,167 | 15,500 | 4,030 |
+| 25 | 177,467 | 26,400 | 5,287 |
+| 50 | 263,467 | 63,800 | 8,600 |
 
 ### Keeping levels
 
@@ -258,4 +271,4 @@ There are three [daily tasks](daily-challenges.md) a day, an easy, a medium and 
 - **Welcome back gift:** once you have played a run, staying away for 3 or more days (counted in UTC) makes your next join pay a one time meta gift: 300 times your [daily task band](daily-challenges.md#bands), times your ascension multiplier. Before that multiplier it is 150 on Fresh, 300 on Growing, 600 on Full Tree and 900 on Ascended.
 - **Streak reminder:** with a [daily task streak](daily-challenges.md#pay-and-the-streak) of 2 or more, a Roblox notification about 20 hours after you leave reminds you to play that day and keep it. You get at most one a day, none once you have played that day, and only if you allow notifications from the game.
 
-<p class="wiki-version">Numbers on this page match Rogue Roller version 3.9.1.</p>
+<p class="wiki-version">Numbers on this page match Rogue Roller version 4.0.0.</p>

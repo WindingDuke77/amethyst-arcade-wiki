@@ -37,7 +37,7 @@ The table is the Growing band (x1).
 | 4 | 200 | 200 | 300 | 400 | 450 |
 | 5 | 250 | 250 | 375 | 500 | 563 |
 | 6 | 300 | 300 | 450 | 600 | 675 |
-| 7+ | 400 + Astral Crate | 400 | 600 | 800 | 900 |
+| 7+ | 400 (Astral Crate on day 7, 14, 21 and so on) | 400 | 600 | 800 | 900 |
 
 Reach a 7 day streak once to earn the **Keeper** dice, and it stays yours even if the streak breaks later.
 
@@ -84,4 +84,4 @@ N is the band's target in the table. A task a band is not dealt never comes up f
 | <span class="rr-day-icon"><img src="../../assets/rogue-roller/icons/climate/lightning.png" alt="" loading="lazy"></span> Get struck by weather N times today. | The whole day | 10 | 16 | 25 | 30 |
 | <span class="rr-day-icon"><img src="../../assets/rogue-roller/icons/daily/dailyNoShop.png" alt="" loading="lazy"></span> Reach tile N without buying an upgrade. | One run | 300 | 800 | 1,200 | 1,500 |
 
-<p class="wiki-version">Numbers on this page match Rogue Roller version 3.9.1.</p>
+<p class="wiki-version">Numbers on this page match Rogue Roller version 4.0.0.</p>

@@ -2,13 +2,13 @@
 
 # Roads and events
 
-<div class="rr-stats"><div class="rr-stat"><span class="rr-stat-value">19</span><span class="rr-stat-label">road events</span></div><div class="rr-stat"><span class="rr-stat-value">3 to 5</span><span class="rr-stat-label">event tiles on a road</span></div><div class="rr-stat"><span class="rr-stat-value">1 in 8</span><span class="rr-stat-label">events dealt gold</span></div><div class="rr-stat"><span class="rr-stat-value">13</span><span class="rr-stat-label">gate variants</span></div></div>
+<div class="rr-stats"><div class="rr-stat"><span class="rr-stat-value">22</span><span class="rr-stat-label">road events</span></div><div class="rr-stat"><span class="rr-stat-value">3 to 5</span><span class="rr-stat-label">event tiles on most roads</span></div><div class="rr-stat"><span class="rr-stat-value">1 in 8</span><span class="rr-stat-label">events dealt gold</span></div><div class="rr-stat"><span class="rr-stat-value">13</span><span class="rr-stat-label">gate variants</span></div></div>
 
-Every biome gate is a choice of two roads. Each road gives you its [perk card](gate-perks.md), leads into its own biome and has **3 to 5 event tiles** before the next gate. An event stops you with a choice of cards: rolls now, a bonus until the gate, a gamble, or a free shop card.
+Every biome gate is a choice of two roads. Each road gives you its [perk card](gate-perks.md), leads into its own biome and has **3 to 5 event tiles** before the next gate (fewer on a short road into Small Town). An event stops you with a choice of cards: rolls now, a bonus until the gate, a gamble, or a free shop card.
 
 ## Picking a road
 
-- Each road card shows its perk, the biome it leads into, how long that biome is and the events on the way. Each road also rolls its own length, from x0.8 to x1.25 of the usual (to the nearest 5 tiles), and its own event pay, from x0.8 to x1.25, so the two roads at a gate can differ. The road card shows both. Event pay scales what the road's events give, except rolls.
+- Each road card shows its perk, the biome it leads into, how long that biome is and the events on the way. Each road also rolls its own length, from x0.8 to x1.25 of the usual (to the nearest 5 tiles), except a road into Small Town, which is then cut to half of that, and its own event pay, from x0.8 to x1.25, so the two roads at a gate can differ. The road card shows both. Event pay scales what the road's events give, the same things depth scales (not rolls, card counts or a Jump's tiles).
 - The left road enters the next biome in the run's order. The right road enters the biome after that, and the biome it skips becomes the next gate's left road.
 - **NEW ROADS** deals both roads again, perk cards included, and uses one of your 2 redeals for the run.
 - **SKIP THE PERK** takes no perk: press it, then tap the road you want. The gate still refuels your rolls.
@@ -20,13 +20,13 @@ Every biome gate is a choice of two roads. Each road gives you its [perk card](g
 - Event tiles are at least 25 tiles apart, and none sit within 12 tiles of a gate.
 - When a roll reaches or passes an event tile, the event opens as soon as the ball stops. If it passed more than one, they open in order.
 - Pick one of the event's cards, or **WALK PAST** to take nothing. A card your run cannot pay for shows what it needs.
-- Every effect an event leaves running ends at the next gate. Sharpen is the one exception: it lasts the whole run.
+- Every effect an event leaves running ends at the next gate, except Sharpen, which lasts the whole run, and the stretches counted in rolls (Rest Here, Jump, Long Way and Plug In), which carry on past the gate until their rolls run out.
 - The tiles counter becomes a road card that shows the events still ahead and how far away the next one is. Event tiles glow on the track, with a badge naming the event.
-- In the Out Of Fuel challenge, cards that give rolls never show, and a Trader, Dare or Shipwreck turns into a Coin.
+- In the Out Of Fuel challenge, cards that give rolls never show, and a Trader, Dare, Shipwreck or Overstimulated turns into a Coin.
 
 ## Where events turn up
 
-Each climate has two events of its own, dealt only on roads into a biome of that climate. The other 9 turn up on any road. Each event tile is drawn by weight, so the number at the bottom of each event below is the chance a tile is that event. Each climate event is 3.5 times as likely as any one of the others.
+Each climate has events of its own (two each, three for Dreamlike), dealt only on roads into a biome of that climate. The other 9 turn up on any road. Each event tile is drawn by weight, so the number at the bottom of each event below is the chance a tile is that event. A climate's own events together are 7 times as likely as any one of the others: 3.5 times each where a climate has two and 2.3 times each where a climate has three.
 
 | Climate | Biomes | Its events |
 | --- | --- | --- |
@@ -35,16 +35,17 @@ Each climate has two events of its own, dealt only on roads into a biome of that
 | ❄️ Frozen | Frost, Cosmos, Aurora | Frozen Chest and Ice Slide |
 | 🌿 Overgrown | Jungle, Toxic, Mire | Vines and Toxic Brew |
 | 🌆 Twilight | Midnight, Sakura, Autumn | Moon Pool and Harvest |
+| 💭 Dreamlike | Dream World, Cyberspace, Small Town | Yard Sale, Glitch and Overstimulated |
 
 ## Gold events
 
-About 1 in 8 event tiles is dealt **gold**, and its cards show **RARE**. A gold event offers the same cards with double the reward: double the rolls, points, extra tiles, bonuses and refreshes, and two of whatever a card gives one of, like a free shop card or a good weather. A gold Merchant sells two copies of a card for its one price.
+About 1 in 8 event tiles is dealt **gold**, and its cards show **RARE**. A gold event offers the same cards with double the reward: double the points, extra tiles, bonuses and refreshes, and two of whatever a card gives one of, like a free shop card or a good weather. Rolls are rounded after gold is counted, so a gold roll card can give less than double: Spare Dice gives 2 rolls, or 3 on gold, and Fill Spark still fills the Spark meter once. A gold Merchant sells two copies of a card for its one price.
 
 ## Deeper roads pay more
 
-Event rewards grow the deeper the road goes: x1 on the road into biome 2, then x0.125 more for each biome after that, up to x3 from biome 18. A gold event gets both. Rewards are rounded to the nearest whole number and never drop below 1. What a card costs, what you lose on a miss and how long an effect lasts stay the same, and so does Big Spender's double tile pay.
+Event rewards grow the deeper the road goes: x1 on the road into biome 2, then x0.125 more for each biome after that, up to x3 from biome 18. A gold event gets both. Rewards are rounded to the nearest whole number and never drop below 1. What a card costs, what you lose on a miss, how long an effect lasts and how many cards or weathers a card gives stay the same, and so do Jump's +5 tiles, Big Spender's double tile pay, Double or Nothing's double and Exploit It's triple.
 
-**Rolls are the exception.** A card that gives rolls never grows with depth: gold still doubles it, and a die that averages more than 10.75 tiles a roll gets fewer, the same discount a gate's refuel takes. The roll numbers on the cards below are for a die at or under that.
+**Rolls are the exception.** A card that gives rolls never grows with depth: gold still raises it, as above, and a die that averages more than 10.75 tiles a roll gets fewer, the same discount a gate's refuel takes. The roll numbers on the cards below are for a die at or under that.
 
 | Road into biome | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16 | 18 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -69,7 +70,7 @@ From gate 2 on, every road card has a **NEXT GATE** row naming the gate at the e
 <div class="rr-card " style="--ring: #22c55e"><div class="rr-card-head"><span class="rr-gem">⚡</span><div class="rr-card-title"><strong>Speed Gate</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #22c55e">Helps</span></div></div></div><p class="rr-card-body">Your next 5 rolls move further, twice as far at first.</p><p class="rr-card-body">Your next 5 rolls move x2, x1.8, x1.6, x1.4, x1.2 as far.</p></div>
 <div class="rr-card " style="--ring: #22c55e"><div class="rr-card-head"><span class="rr-gem">💰</span><div class="rr-card-title"><strong>Point Gate</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #22c55e">Helps</span></div></div></div><p class="rr-card-body">Points x2 until the next gate, a little less each roll.</p><p class="rr-card-body">x2 at first, 0.05 less each roll, back to x1 after 20 rolls.</p></div>
 <div class="rr-card " style="--ring: #22c55e"><div class="rr-card-head"><span class="rr-gem">🌊</span><div class="rr-card-title"><strong>Flow Gate</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #22c55e">Helps</span></div></div></div><p class="rr-card-body">Spark fills as you pass, then charges twice as fast until the next gate.</p><p class="rr-card-body">One Spark payout as you cross, then Spark charges x2 until the next gate.</p></div>
-<div class="rr-card " style="--ring: #22c55e"><div class="rr-card-head"><span class="rr-gem">📑</span><div class="rr-card-title"><strong>Dupli Gate</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #22c55e">Helps</span></div></div></div><p class="rr-card-body">Pay 8 rolls to copy one of your perks.</p><p class="rr-card-body">Offers up to 3 of your perks. A perk that gives rolls, or one at its cap, cannot be copied. With nothing to copy it deals its perks like a normal gate. You can walk past.</p></div>
+<div class="rr-card " style="--ring: #22c55e"><div class="rr-card-head"><span class="rr-gem">📑</span><div class="rr-card-title"><strong>Dupli Gate</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #22c55e">Helps</span></div></div></div><p class="rr-card-body">Copy one of your perks for 4 to 20 rolls. Rarer ones cost more.</p><p class="rr-card-body">Lists every perk you hold that a second copy still helps, cheapest first (up to 60). A copy costs 4 rolls for grey, 8 rolls for green, 12 rolls for blue, 16 rolls for purple, 20 rolls for gold. A perk that gives rolls, or one at its cap, cannot be copied. With nothing to copy it deals its perks like a normal gate. You can walk past.</p></div>
 <div class="rr-card " style="--ring: #ef4444"><div class="rr-card-head"><span class="rr-gem">💸</span><div class="rr-card-title"><strong>Avarice Gate</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #ef4444">Hurts</span></div></div></div><p class="rr-card-body">Points x0.5 until the next gate, a little less each roll.</p><p class="rr-card-body">x0.5 at first, 0.05 less each roll, never under x0.25.</p></div>
 <div class="rr-card " style="--ring: #ef4444"><div class="rr-card-head"><span class="rr-gem">🌧️</span><div class="rr-card-title"><strong>Unlucky Gate</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #ef4444">Hurts</span></div></div></div><p class="rr-card-body">Only grey perks here, and no events on the roads after it.</p><p class="rr-card-body">If no grey perk is left to deal, the gate deals as normal.</p></div>
 <div class="rr-card " style="--ring: #ef4444"><div class="rr-card-head"><span class="rr-gem">🛢️</span><div class="rr-card-title"><strong>Tar Gate</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #ef4444">Hurts</span></div></div></div><p class="rr-card-body">Your next 10 rolls move half as far.</p><p class="rr-card-body">Rounded up, never under 1 tile.</p></div>
@@ -95,6 +96,9 @@ Each event lists the cards it offers, with the numbers they show on the road int
 <div class="rr-card " style="--ring: #3ddc97"><div class="rr-card-head"><span class="rr-gem">🧪</span><div class="rr-card-title"><strong>Toxic Brew</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #3b82f6">🌿 Overgrown</span></div></div></div><p class="rr-card-body"><b>Drink:</b> Even odds: every tile pays +50% until the gate, or you lose 5 rolls.</p><p class="rr-card-body"><b>Sell It:</b> Take 1 roll.</p><div class="rr-card-foot"><span class="rr-price"><small>Each event tile</small><b>21.9%</b></span></div></div>
 <div class="rr-card " style="--ring: #be7cff"><div class="rr-card-head"><span class="rr-gem">🌕</span><div class="rr-card-title"><strong>Moon Pool</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #3b82f6">🌆 Twilight</span></div></div></div><p class="rr-card-body"><b>Bathe:</b> Dark tiles pay 3 times and light tiles pay nothing until the gate.</p><p class="rr-card-body"><b>Drink:</b> Take 1 roll.</p><div class="rr-card-foot"><span class="rr-price"><small>Each event tile</small><b>21.9%</b></span></div></div>
 <div class="rr-card " style="--ring: #be7cff"><div class="rr-card-head"><span class="rr-gem">🍂</span><div class="rr-card-title"><strong>Harvest</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #3b82f6">🌆 Twilight</span></div></div></div><p class="rr-card-body"><b>Reap:</b> Take points worth half of what this road has paid you so far.</p><p class="rr-card-body"><b>Store It:</b> Bank 3 free shop refreshes until the gate.</p><div class="rr-card-foot"><span class="rr-price"><small>Each event tile</small><b>21.9%</b></span></div></div>
+<div class="rr-card " style="--ring: #ff6fd8"><div class="rr-card-head"><span class="rr-gem">🏷️</span><div class="rr-card-title"><strong>Yard Sale</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #3b82f6">💭 Dreamlike</span></div></div></div><p class="rr-card-body"><b>Rummage:</b> Take a random card from the shop, free.</p><p class="rr-card-body"><b>Sell Your Junk:</b> Take 1 roll.</p><div class="rr-card-foot"><span class="rr-price"><small>Each event tile</small><b>14.6%</b></span></div></div>
+<div class="rr-card " style="--ring: #ff6fd8"><div class="rr-card-head"><span class="rr-gem">👾</span><div class="rr-card-title"><strong>Glitch</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #3b82f6">💭 Dreamlike</span></div></div></div><p class="rr-card-body"><b>Exploit It:</b> Even odds: your next roll pays triple, or nothing at all.</p><p class="rr-card-body"><b>Reboot:</b> Take 1 roll.</p><div class="rr-card-foot"><span class="rr-price"><small>Each event tile</small><b>14.6%</b></span></div></div>
+<div class="rr-card " style="--ring: #ff6fd8"><div class="rr-card-head"><span class="rr-gem">🔌</span><div class="rr-card-title"><strong>Overstimulated</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #3b82f6">💭 Dreamlike</span></div></div></div><p class="rr-card-body"><b>Plug In:</b> Take 2 rolls now. Your next 10 rolls move 3 tiles less and pay 15% less.</p><p class="rr-card-body"><b>Log Off:</b> Take 1 roll.</p><p class="rr-card-body">Its rolls count on past the next gate, so a stretch picked near the end of a road still finishes.</p><div class="rr-card-foot"><span class="rr-price"><small>Each event tile</small><b>14.6%</b></span></div></div>
 </div>
 
 ### Any road
@@ -132,6 +136,9 @@ The [Autopilot](store.md#game-passes) pass adds a **Road events** row to the AUT
 | Toxic Brew | Sell It | Drink |
 | Moon Pool | Drink | Bathe |
 | Harvest | Reap | Reap |
+| Yard Sale | Sell Your Junk | Rummage |
+| Glitch | Reboot | Exploit It |
+| Overstimulated | Log Off | Plug In |
 | Trader | Spare Dice | Big Spender |
 | Coin | Free Upgrade | Double or Nothing |
 | Blacksmith | Sharpen | Sharpen |
@@ -139,4 +146,4 @@ The [Autopilot](store.md#game-passes) pass adds a **Road events** row to the AUT
 | Dare | Play It Safe | Take the Dare |
 | Toll | Pay | Pay |
 
-<p class="wiki-version">Numbers on this page match Rogue Roller version 3.9.1.</p>
+<p class="wiki-version">Numbers on this page match Rogue Roller version 4.0.0.</p>

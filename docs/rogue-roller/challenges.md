@@ -33,12 +33,12 @@ Targets are in medal order: Clear / Bronze / Silver / Gold / Platinum.
 | Challenge | Rules | Scored on | Targets | Perk |
 | --- | --- | --- | --- | --- |
 | ⛽ Gas Station Membership | Shop refresh prices rise twice as fast and upgrade prices 1.75x as fast. Refuel always costs 800. Gates give 1.5x rolls. | tiles | 5,000 / 10,000 / 12,500 / 17,500 / 25,000 | Full Service |
-| 🛠️ Faulty Engine | Every roll costs 2 rolls, plus 1 more for every 1,000 tiles. | points | 1,000,000 / 5,000,000 / 50,000,000 / 250,000,000 / 3,125,000,000 | Overhaul |
-| 📈 Inflation | Every biome gate raises shop prices by 25%, compounding. | points | 10,000,000 / 25,000,000 / 125,000,000 / 625,000,000 / 3,125,000,000 | Bull Market |
+| 🛠️ Faulty Engine | You start with 60 rolls. Every roll costs 2 rolls, plus 1 more for every 1,000 tiles. | points | 1,000,000 / 5,000,000 / 50,000,000 / 250,000,000 / 3,125,000,000 | Overhaul |
+| 📈 Inflation | Every biome gate raises shop prices by 25%, compounding. | points | 10,000,000 / 25,000,000 / 125,000,000 / 625,000,000 / 1,500,000,000 | Bull Market |
 | 🏜️ Drought | Every roll pays half. | points | 10,000,000 / 25,000,000 / 125,000,000 / 625,000,000 / 3,125,000,000 | Oasis |
 | 🪙 Coinflip: Worse Edition | Every roll pays double or nothing, with even odds. | points | 10,000,000 / 25,000,000 / 125,000,000 / 625,000,000 / 3,125,000,000 | Heads Up |
 | 🎲 Unrigged | Your forged faces do nothing. | points | 5,000,000 / 15,000,000 / 45,000,000 / 105,000,000 / 225,000,000 | Fair Play |
-| 🪫 Out Of Fuel | Nothing refuels: no gate rolls, no Spark rolls, no Refuel, no Fresh Legs, no Sixth Sense. | tiles | 1,500 / 3,000 / 6,000 / 9,000 / 25,000 | Reserve Tank |
+| 🪫 Out Of Fuel | You start with 165 rolls. Nothing refuels: no gate rolls, no Spark rolls, no Refuel, no Fresh Legs, no Sixth Sense. | tiles | 1,500 / 3,000 / 6,000 / 9,000 / 25,000 | Reserve Tank |
 | 🚫 Perk Hater | Biome gates deal no perk cards. The refuel still pays. | points | 10,000,000 / 25,000,000 / 125,000,000 / 625,000,000 / 3,125,000,000 | Lone Wolf |
 
 ## The Daily Run
@@ -60,4 +60,4 @@ When a day closes at 00:00 UTC, its top 10 win meta, paid on their next join wit
 | #2 to #3 | 600 meta |
 | #4 to #10 | 300 meta |
 
-<p class="wiki-version">Numbers on this page match Rogue Roller version 3.9.1.</p>
+<p class="wiki-version">Numbers on this page match Rogue Roller version 4.0.0.</p>

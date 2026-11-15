@@ -4,7 +4,7 @@
 
 <div class="rr-banner"><img src="../../assets/rogue-roller/biomes.jpg" alt="The Rogue Roller biomes"></div>
 
-There are **15 biomes**. Their order is shuffled at the start of every run, and after the 15th biome the same order repeats. Each biome ends at a gate, see [biomes and gates](basics.md#biomes-and-gates).
+There are **18 biomes**. Their order is shuffled at the start of every run, and after the 18th biome the same order repeats. Each biome ends at a gate, see [biomes and gates](basics.md#biomes-and-gates).
 
 ## Looks
 
@@ -26,6 +26,9 @@ Each biome has its own tile colours and something in the air, like falling snow 
 <div class="rr-card rr-biome" style="--ring: rgb(68, 148, 130)"><div class="rr-card-head"><div class="rr-card-title"><strong>Aurora</strong><div class="rr-tags"><span class="rr-tag rr-tag--plain">Falling snow</span><span class="rr-tag rr-tag--plain">Snowy owls</span><span class="rr-tag rr-tag--plain">Sound: a still polar hush</span></div></div></div><p class="rr-card-body">Ice white and deep sea blue tiles on an ice field under green light.</p><div class="rr-scene rr-scene--snow" style="--light: rgb(220, 250, 240); --dark: rgb(20, 60, 80); --void: rgb(16, 40, 70); --sparkle: rgb(120, 255, 190)" aria-hidden="true"><div class="rr-board"><span><i></i><i></i><i></i><i></i><i></i><i></i></span></div><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i></div></div>
 <div class="rr-card rr-biome" style="--ring: rgb(110, 90, 146)"><div class="rr-card-head"><div class="rr-card-title"><strong>Mire</strong><div class="rr-tags"><span class="rr-tag rr-tag--plain">Glowing spores</span><span class="rr-tag rr-tag--plain">Glowing moths and flies</span><span class="rr-tag rr-tag--plain">Sound: a bubbling bog</span></div></div></div><p class="rr-card-body">Pale moss and peat brown tiles in a swamp lit by glowing mushrooms.</p><div class="rr-scene rr-scene--spores" style="--light: rgb(200, 235, 170); --dark: rgb(40, 48, 30); --void: rgb(30, 40, 36); --sparkle: rgb(190, 140, 255)" aria-hidden="true"><div class="rr-board"><span><i></i><i></i><i></i><i></i><i></i><i></i></span></div><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i></div></div>
 <div class="rr-card rr-biome" style="--ring: rgb(188, 101, 55)"><div class="rr-card-head"><div class="rr-card-title"><strong>Autumn</strong><div class="rr-tags"><span class="rr-tag rr-tag--plain">Falling petals</span><span class="rr-tag rr-tag--plain">Crows and butterflies</span><span class="rr-tag rr-tag--plain">Sound: rustling leaves</span></div></div></div><p class="rr-card-body">Peach and maple red tiles in the woods at dusk, with orange leaves falling.</p><div class="rr-scene rr-scene--petals" style="--light: rgb(255, 214, 160); --dark: rgb(110, 44, 24); --void: rgb(120, 52, 40); --sparkle: rgb(255, 150, 70)" aria-hidden="true"><div class="rr-board"><span><i></i><i></i><i></i><i></i><i></i><i></i></span></div><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i></div></div>
+<div class="rr-card rr-biome" style="--ring: rgb(196, 159, 232)"><div class="rr-card-head"><div class="rr-card-title"><strong>Dream World</strong><div class="rr-tags"><span class="rr-tag rr-tag--plain">Rising bubbles</span><span class="rr-tag rr-tag--plain">Floating sheep</span><span class="rr-tag rr-tag--plain">Sound: slow wind chimes</span></div></div></div><p class="rr-card-body">Pale lilac and deep violet tiles among cloud puffs, floating doors and stairs to nowhere under a crescent moon.</p><div class="rr-scene rr-scene--bubbles" style="--light: rgb(233, 228, 255); --dark: rgb(91, 74, 158); --void: rgb(138, 120, 224); --sparkle: rgb(255, 198, 239)" aria-hidden="true"><div class="rr-board"><span><i></i><i></i><i></i><i></i><i></i><i></i></span></div><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i></div></div>
+<div class="rr-card rr-biome" style="--ring: rgb(19, 124, 135)"><div class="rr-card-head"><div class="rr-card-title"><strong>Cyberspace</strong><div class="rr-tags"><span class="rr-tag rr-tag--plain">Rising neon streaks</span><span class="rr-tag rr-tag--plain">A swarm of rotor drones</span><span class="rr-tag rr-tag--plain">Sound: a deep fluttering hum</span></div></div></div><p class="rr-card-body">Ice cyan and midnight navy tiles between neon towers, data pillars and floating cubes in a black void.</p><div class="rr-scene rr-scene--pixels" style="--light: rgb(196, 251, 255); --dark: rgb(11, 26, 58); --void: rgb(4, 6, 15); --sparkle: rgb(34, 242, 255)" aria-hidden="true"><div class="rr-board"><span><i></i><i></i><i></i><i></i><i></i><i></i></span></div><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i></div></div>
+<div class="rr-card rr-biome" style="--ring: rgb(188, 199, 181)"><div class="rr-card-head"><div class="rr-card-title"><strong>Small Town</strong><div class="rr-tags"><span class="rr-tag rr-tag--plain">Falling petals</span><span class="rr-tag rr-tag--plain">Balloons drifting up on their strings</span><span class="rr-tag rr-tag--plain">Sound: late morning birds</span></div></div></div><p class="rr-card-body">Cream and slate tiles past houses, picket fences, street lamps and round trees under a blue sky.</p><div class="rr-scene rr-scene--petals" style="--light: rgb(243, 234, 211); --dark: rgb(74, 83, 97); --void: rgb(120, 174, 224); --sparkle: rgb(255, 224, 138)" aria-hidden="true"><div class="rr-board"><span><i></i><i></i><i></i><i></i><i></i><i></i></span></div><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i><i class="rr-mote"></i></div></div>
 </div>
 
 ## Moving scenery and graphics
@@ -39,7 +42,7 @@ Each biome has its own tile colours and something in the air, like falling snow 
 
 ## Lengths
 
-The length depends on how many biomes into the run you are, not which biome it is.
+The usual length depends on how many biomes into the run you are, not which biome it is. Each road also rolls its own length, from x0.8 to x1.25 of the usual (to the nearest 5 tiles), except a road into Small Town, which is then cut to half of that. Biome 1 has no road, so it is always 60 tiles, whichever biome it is. The table shows the usual lengths, so the gates of a real run drift from it.
 
 | Biome number | Tiles long | Gate is at tile |
 | --- | --- | --- |
@@ -58,10 +61,13 @@ The length depends on how many biomes into the run you are, not which biome it i
 | 13 | 1,570 | 10,605 |
 | 14 | 1,695 | 12,300 |
 | 15 | 1,820 | 14,120 |
+| 16 | 1,945 | 16,065 |
+| 17 | 2,070 | 18,135 |
+| 18 | 2,195 | 20,330 |
 
 ## Climates and weather
 
-Every biome belongs to one of **5 climates**, 3 biomes each. Some forge effects and meta tree nodes only work in one climate.
+Every biome belongs to one of **6 climates**, 3 biomes each. Some forge effects and meta tree nodes only work in one climate.
 
 Weather can strike in every run. Each roll has a **3%** chance to start the good weather of the climate you are in, and a **2%** chance to start its bad weather instead. Good weather lasts 10 rolls and bad weather 10, counting the roll it started on. A new strike replaces whatever weather is running; weather never stacks. Bad weather never stops a roll moving at least one tile. The weather in play shows under **EFFECTS** in the run panel, with the rolls it has left.
 
@@ -76,6 +82,7 @@ Weather can strike in every run. Each roll has a **3%** chance to start the good
 | ❄️ Frozen | Frost, Cosmos, Aurora | Snowblind | Black Ice |
 | 🌿 Overgrown | Jungle, Toxic, Mire | Overgrowth | Mudslide |
 | 🌆 Twilight | Midnight, Sakura, Autumn | Moonstruck | Gloom |
+| 💭 Dreamlike | Dream World, Cyberspace, Small Town | Daydream | Static |
 
 ### Good weather
 
@@ -85,6 +92,7 @@ Weather can strike in every run. Each roll has a **3%** chance to start the good
 <div class="rr-card " style="--ring: #3b82f6"><div class="rr-card-head"><img class="rr-art rr-art--icon" src="../../assets/rogue-roller/icons/climate/snowblind.png" alt="" loading="lazy"><div class="rr-card-title"><strong>Snowblind</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #3b82f6">Frozen</span></div></div></div><p class="rr-card-body">Every tile you pass is worth +4.</p></div>
 <div class="rr-card " style="--ring: #3b82f6"><div class="rr-card-head"><img class="rr-art rr-art--icon" src="../../assets/rogue-roller/icons/climate/overgrowth.png" alt="" loading="lazy"><div class="rr-card-title"><strong>Overgrowth</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #3b82f6">Overgrown</span></div></div></div><p class="rr-card-body">Every roll moves 2 more tiles.</p></div>
 <div class="rr-card " style="--ring: #3b82f6"><div class="rr-card-head"><img class="rr-art rr-art--icon" src="../../assets/rogue-roller/icons/climate/moonstruck.png" alt="" loading="lazy"><div class="rr-card-title"><strong>Moonstruck</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #3b82f6">Twilight</span></div></div></div><p class="rr-card-body">Light and dark bonuses both count on every tile.</p></div>
+<div class="rr-card " style="--ring: #3b82f6"><div class="rr-card-head"><img class="rr-art rr-art--icon" src="../../assets/rogue-roller/icons/climate/daydream.png" alt="" loading="lazy"><div class="rr-card-title"><strong>Daydream</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #3b82f6">Dreamlike</span></div></div></div><p class="rr-card-body">Every roll pays 30% more.</p></div>
 </div>
 
 ### Bad weather
@@ -95,6 +103,7 @@ Weather can strike in every run. Each roll has a **3%** chance to start the good
 <div class="rr-card " style="--ring: #ec4899"><div class="rr-card-head"><img class="rr-art rr-art--icon" src="../../assets/rogue-roller/icons/climate/blackice.png" alt="" loading="lazy"><div class="rr-card-title"><strong>Black Ice</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #ec4899">Frozen</span></div></div></div><p class="rr-card-body">Every roll moves 1 tile less.</p></div>
 <div class="rr-card " style="--ring: #ec4899"><div class="rr-card-head"><img class="rr-art rr-art--icon" src="../../assets/rogue-roller/icons/climate/mudslide.png" alt="" loading="lazy"><div class="rr-card-title"><strong>Mudslide</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #ec4899">Overgrown</span></div></div></div><p class="rr-card-body">Every roll counts 1 lower.</p></div>
 <div class="rr-card " style="--ring: #ec4899"><div class="rr-card-head"><img class="rr-art rr-art--icon" src="../../assets/rogue-roller/icons/climate/gloom.png" alt="" loading="lazy"><div class="rr-card-title"><strong>Gloom</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #ec4899">Twilight</span></div></div></div><p class="rr-card-body">Every roll pays 25% less.</p></div>
+<div class="rr-card " style="--ring: #ec4899"><div class="rr-card-head"><img class="rr-art rr-art--icon" src="../../assets/rogue-roller/icons/climate/static.png" alt="" loading="lazy"><div class="rr-card-title"><strong>Static</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #ec4899">Dreamlike</span></div></div></div><p class="rr-card-body">Light and dark tiles lose their + point bonuses.</p></div>
 </div>
 
-<p class="wiki-version">Numbers on this page match Rogue Roller version 3.9.1.</p>
+<p class="wiki-version">Numbers on this page match Rogue Roller version 4.0.0.</p>
