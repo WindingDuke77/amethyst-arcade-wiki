@@ -30,7 +30,7 @@ Where Roblox limits paid random items, the Crate Master pass and roll packs are 
 
 ## Roll packs
 
-Offered when a run gets low on rolls. When a run runs out, the **OUT OF ROLLS** offer gives you 12 seconds to buy a pack and carry on, from your 6th run on. No rolls are sold in a Daily Run, the Out Of Fuel challenge or a [sandbox](basics.md#sandbox).
+Offered when a run gets low on rolls. When a run runs out, the **OUT OF ROLLS** offer gives you 12 seconds to buy a pack and carry on, from your 6th run on. When rolls cost more deep in a run, a pack gives that many more, so it always pays for the same number of rolls. No rolls are sold in a Daily Run, the Out Of Fuel challenge or a [sandbox](basics.md#sandbox).
 
 <div class="rr-grid ">
 <div class="rr-card " style="--ring: #22c55e"><div class="rr-card-head"><img class="rr-art" src="../../assets/rogue-roller/store/rolls25.png" alt="" loading="lazy"><div class="rr-card-title"><strong>+25 Rolls</strong></div></div><p class="rr-card-body">25 extra rolls, added to this run right now.</p></div>
