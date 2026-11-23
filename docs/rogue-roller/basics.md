@@ -113,11 +113,11 @@ The shop sells [upgrade cards](shop-upgrades.md) for points. Cards only last for
 
 ## Spark
 
-Your Spark source charges the Spark meter as you play. When the meter fills, it pays you rolls.
+Your Spark source charges the Spark meter as you play. When the meter fills, it gives you free rolls: they cost nothing at any roll price and last until you use them.
 
-- A fill needs **44 Spark** and pays **2 rolls**.
+- A fill needs **44 Spark** and gives **1 free roll** (2 with the Overcharge shop card).
 - Every payout makes the next fill cost 1 more, for the rest of the run.
-- Some limits no upgrade can pass: a source charges at most 5 Spark at a time (6 with the Dynamo node), a fill never costs less than 39, and a fill never pays more than 3 rolls. The Surge and Ember [forge effects](forge.md) add their charge on top.
+- Some limits no upgrade can pass: a source charges at most 5 Spark at a time (6 with the Dynamo node), a fill never costs less than 39, and a fill never gives more than 2 free rolls. The Surge and Ember [forge effects](forge.md) add their charge on top.
 
 ## Save and quit
 
