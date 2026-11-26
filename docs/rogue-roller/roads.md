@@ -43,7 +43,7 @@ About 1 in 8 event tiles is dealt **gold**, and its cards show **RARE**. A gold 
 
 ## Deeper roads pay more
 
-Event rewards grow the deeper the road goes: x1 on the road into biome 2, then x0.125 more for each biome after that, up to x3 from biome 18. A gold event gets both. Rewards are rounded to the nearest whole number and never drop below 1. What a card costs, what you lose on a miss, how long an effect lasts and how many cards or weathers a card gives stay the same, and so do Jump's +5 tiles, Big Spender's double tile pay, Double or Nothing's double and Exploit It's triple.
+Event rewards grow the deeper the road goes: x1 on the road into biome 2, then x0.125 more for each biome after that, up to x3 from biome 18. A gold event gets both. Rewards are rounded to the nearest whole number and never drop below 1. What a card costs, what you lose on a miss, how long an effect lasts and how many cards or weathers a card gives stay the same, and so do Jump's +5 tiles, Big Spender's double tile pay, Double or Nothing's double and Exploit It's triple, which a gold event does not raise either. The roll costs and losses on the cards below are at a roll price of 1: from gate 16 on they rise with the [roll price](basics.md), like every roll cost.
 
 **Rolls are the exception.** A card that gives rolls never grows with depth: gold still raises it, as above, and a die that averages more than 10.75 tiles a roll gets fewer, the same discount a gate's refuel takes. The roll numbers on the cards below are for a die at or under that.
 

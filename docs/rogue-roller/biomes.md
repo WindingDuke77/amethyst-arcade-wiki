@@ -4,7 +4,7 @@
 
 <div class="rr-banner"><img src="../../assets/rogue-roller/biomes.jpg" alt="The Rogue Roller biomes"></div>
 
-There are **18 biomes**. Their order is shuffled at the start of every run, and after the 18th biome the same order repeats. Each biome ends at a gate, see [biomes and gates](basics.md#biomes-and-gates).
+There are **18 biomes**. Their order is shuffled at the start of every run, and after the 18th biome the same order repeats. Daily Runs add the three newest biomes from 1 December 2026, so a day's route never changes part way through. Each biome ends at a gate, see [biomes and gates](basics.md#biomes-and-gates).
 
 ## Looks
 

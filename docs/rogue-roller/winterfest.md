@@ -4,7 +4,7 @@
 
 **Winterfest** runs from **Tuesday 1 December 00:00 UTC** to **Tuesday 5 January 00:00 UTC**. It turns itself on and off; no update is needed.
 
-While it runs, every biome hides **5 Sugar Cube tiles**, spread along the road. Walk over one and its cube is yours: cubes count the moment your ball passes the tile, even mid roll, and they are saved at once, so leaving a run loses none. A run collects at most **60 cube tiles**; after that it stops dropping them. Sandbox runs drop no cubes. A cube tile is marked on the board once it is 26 tiles or fewer ahead of you, up to 3 at a time, and the run counter shows how many you have taken.
+While it runs, every biome hides **5 Sugar Cube tiles**, spread along the road. Walk over one and its cube is yours: cubes count the moment your ball passes the tile, even mid roll, and they go on your profile at once, so leaving a run loses none. A run collects at most **60 cube tiles**; after that it stops dropping them. Sandbox runs drop no cubes. A cube tile is marked on the board once it is 26 tiles or fewer ahead of you, up to 3 at a time, and the run counter shows how many you have taken.
 
 ## Bounties
 

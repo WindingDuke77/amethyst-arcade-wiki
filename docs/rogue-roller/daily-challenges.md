@@ -2,7 +2,7 @@
 
 # Daily tasks
 
-Every day has three tasks: an easy, a medium and a hard one. Days change at **00:00 UTC**. Everyone on the same band gets the same three, and the targets and the pay fit your build. Finish a task in a run and it is paid when that run ends, or straight away if you [save and quit](basics.md#save-and-quit) or leave the game. A forge card levelled up by a merge in the Forge is paid at once.
+Every day has three tasks: an easy, a medium and a hard one. Days change at **00:00 UTC**. Everyone on the same band gets the same three (a task you could never finish, like levelling a forge card before you have the Forge, is swapped for the next one), and the targets and the pay fit your build. Finish a task in a run and it is paid when that run ends, or straight away if you [save and quit](basics.md#save-and-quit) or leave the game. A forge card levelled up by a merge in the Forge is paid at once.
 
 - A run counts toward the tasks of the day it started, even if it goes past midnight.
 - A run you save and then continue on a later UTC day than the one it started on no longer counts toward any task.
@@ -23,7 +23,7 @@ Your band is set by your build the first time you play each day, and holds for t
 
 ## Pay and the streak
 
-Finish any task on back to back days to build a streak. Miss a day and the streak starts again from day 1. Each day has a base pay by streak day, times your band: easy pays the base, medium 1.5x and hard 2x. Finishing all three in one day adds 50% of the three on top. Every 7th day of a streak also opens a free **Astral Crate**, or pays its 850 meta price where crates are not on sale. Ascending raises all of it by your ascension multiplier; Double Meta and Alchemist do not. With a streak of 2 or more, a [streak reminder](basics.md#coming-back) notification reminds you to play the next day.
+Finish any task on back to back days to build a streak. Miss a day and the streak starts again from day 1. Each day has a base pay by streak day, times your band: easy pays the base, medium 1.5x and hard 2x. Finishing all three in one day adds 50% of the three on top. Every 7th day of a streak also opens a free **Astral Crate**, or pays its flat 850 meta price where crates are not on sale. Ascending raises the rest of it by your ascension multiplier; Double Meta and Alchemist do not. With a streak of 2 or more, a [streak reminder](basics.md#coming-back) notification reminds you to play the next day.
 
 <div class="rr-ladder"><div class="rr-step"><b>100</b><i style="height: 18%"></i><small>Day 1</small></div><div class="rr-step"><b>125</b><i style="height: 22%"></i><small>Day 2</small></div><div class="rr-step"><b>150</b><i style="height: 26%"></i><small>Day 3</small></div><div class="rr-step"><b>200</b><i style="height: 35%"></i><small>Day 4</small></div><div class="rr-step"><b>250</b><i style="height: 44%"></i><small>Day 5</small></div><div class="rr-step"><b>300</b><i style="height: 52%"></i><small>Day 6</small></div><div class="rr-step"><b>400</b><i style="height: 70%"></i><small>Day 7+</small></div></div>
 

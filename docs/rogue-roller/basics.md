@@ -79,7 +79,7 @@ Anyone who had already used the Forge (opened a crate, or has a card in the bag 
 The board is split into [biomes](biomes.md). Each one ends at a gate tile, and your ball stops on the gate even if the roll had moves left.
 
 - Reaching a gate refuels your rolls: **11** at the first gate (more with Gate Greeter in the [meta tree](meta-tree.md)), then each gate gives 20% less than the one before. A die that averages more than 10.75 tiles a roll gets a little less, so a faster die does not refuel faster.
-- **Rolls cost more deep in a run.** Every gate you cross after gate 15 makes a roll cost 10% more: 2 rolls after gate 25, 3 after gate 35. A price like 1.5 takes 1 roll, then 2, so two rolls cost three, and the ROLL button says what the next roll takes. Roll costs on road events and gates (Big Spender, Thaw It, a Dupli copy and the like) rise with it; rolls you are given do not. The price stays at 1 in your first 5 runs, a Daily Run and the Out Of Fuel challenge. Faulty Engine keeps its own rule.
+- **Rolls cost more deep in a run.** Every gate you cross after gate 15 makes a roll cost 10% more: 2 rolls after gate 25, 3 after gate 35. A price like 1.5 takes 1 roll, then 2, so two rolls cost three, and the ROLL button says what the next roll takes. Roll costs on road events and gates (Big Spender, Thaw It, a Dupli copy and the like) rise with it; rolls you are given do not. A roll pack you buy in a run rises with it too, so a pack always buys the same number of rolls. The price stays at 1 in your first 5 runs, a Daily Run and the Out Of Fuel challenge. Faulty Engine keeps its own rule.
 - Each gate offers a choice of two roads. Each road has a free [perk card](gate-perks.md), leads into its own biome and has 3 to 5 event tiles (fewer on a short road into Small Town) before the next gate. From gate 2 on, a road can end at a [gate variant](roads.md#gate-variants). See [Roads and events](roads.md).
 - At the first gate you pick your [Spark source](gate-perks.md#spark-sources) before your road. On your very first run the game gives you **Steady Drip** instead, so that gate asks only for your road. From your second run you choose, and Daily Runs and challenges always let you choose.
 - **NEW ROADS** deals both roads again, perk cards included. You can redeal 2 times per run, at most once per gate. The Spark choice cannot be redealt.
@@ -117,7 +117,7 @@ Your Spark source charges the Spark meter as you play. When the meter fills, it 
 
 - A fill needs **44 Spark** and gives **1 free roll** (2 with the Overcharge shop card).
 - Every payout makes the next fill cost 1 more, for the rest of the run.
-- Some limits no upgrade can pass: a source charges at most 5 Spark at a time (6 with the Dynamo node), a fill never costs less than 39, and a fill never gives more than 2 free rolls. The Surge and Ember [forge effects](forge.md) add their charge on top.
+- Some limits no upgrade can pass: a source charges at most 5 Spark at a time (6 with the Dynamo node), a fill never costs less than 39, and a fill never gives more than 2 free rolls. The Surge and Ember [forge effects](forge.md) add their charge on top, and a Flow Gate doubles every charge until the next gate.
 
 ## Save and quit
 
