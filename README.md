@@ -13,7 +13,18 @@ cd ../AmethystArcadeWiki
 git add -A && git commit -m "Update Rogue Roller pages" && git push
 ```
 
-Hand written pages: `docs/index.md`, `docs/rogue-roller/index.md`, `docs/suggest-a-change.md`.
+Hand written pages: `docs/index.md`, `docs/rogue-roller/index.md`, `docs/chezz/index.md`, `docs/suggest-a-change.md`.
+
+## Updating Chezz numbers
+
+The pages under `docs/chezz/` except `index.md` are generated from Chezz's Config:
+
+```bash
+cd ../Chezz
+python tools/gen_wiki.py
+cd ../AmethystArcadeWiki
+git add -A && git commit -m "Update Chezz pages" && git push
+```
 
 ## Preview locally
 

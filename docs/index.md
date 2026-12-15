@@ -23,6 +23,19 @@ hide:
 <a class="aa-tile" href="rogue-roller/biomes/" style="--ring: #14b8a6"><img src="assets/rogue-roller/icons/sections/biomes.png" alt=""><span><strong>Biomes</strong><span class="aa-tile-text">Every biome, its look, weather, creatures and sounds, and how long each one is.</span></span></a>
 </div>
 
+## Chezz
+
+<div class="aa-tiles">
+<a class="aa-tile" href="chezz/basics/" style="--ring: #81b64c"><img src="assets/chezz/icon.png" alt=""><span><strong>The basics</strong><span class="aa-tile-text">Fling chess: a turn, health and damage, winning, rating and what each game pays.</span></span></a>
+<a class="aa-tile" href="chezz/pieces/" style="--ring: #81b64c"><img src="assets/chezz/pieces/king.png" alt=""><span><strong>Pieces</strong><span class="aa-tile-text">Every piece's health, Attack, Defence and lanes.</span></span></a>
+<a class="aa-tile" href="chezz/modes/" style="--ring: #4a90e2"><img src="assets/chezz/icons/party.png" alt=""><span><strong>Game modes</strong><span class="aa-tile-text">Classic, No Edges, Wildcard, Rumble and the modifiers.</span></span></a>
+<a class="aa-tile" href="chezz/bots/" style="--ring: #4a90e2"><img src="assets/chezz/badges/botBoss.png" alt=""><span><strong>Bots, puzzles and the range</strong><span class="aa-tile-text">The bot ladder, the daily puzzle and the aim range.</span></span></a>
+<a class="aa-tile" href="chezz/progression/" style="--ring: #f5c042"><img src="assets/chezz/store/seasonPremium.png" alt=""><span><strong>Season, quests and mastery</strong><span class="aa-tile-text">Season tiers, quests, piece mastery and clubs.</span></span></a>
+<a class="aa-tile" href="chezz/cosmetics/" style="--ring: #a569bd"><img src="assets/chezz/crates/king.png" alt=""><span><strong>Cosmetics and crates</strong><span class="aa-tile-text">Skins, crate odds and where every skin comes from.</span></span></a>
+<a class="aa-tile" href="chezz/badges/" style="--ring: #a569bd"><img src="assets/chezz/badges/regicide.png" alt=""><span><strong>Badges</strong><span class="aa-tile-text">All the badges and how to earn them.</span></span></a>
+<a class="aa-tile" href="chezz/store/" style="--ring: #f5c042"><img src="assets/chezz/store/coins3000.png" alt=""><span><strong>Store</strong><span class="aa-tile-text">Passes, coin packs and what Premium gives you.</span></span></a>
+</div>
+
 ## Community
 
 <div class="aa-tiles">

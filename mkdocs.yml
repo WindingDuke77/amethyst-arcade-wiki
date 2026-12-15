@@ -1,6 +1,6 @@
 site_name: Amethyst Arcade Wiki
 site_url: https://wiki.amethystarcade.games/
-site_description: Guides, numbers and reference for Amethyst Arcade games, starting with Rogue Roller.
+site_description: Guides, numbers and reference for Amethyst Arcade games, Rogue Roller and Chezz.
 repo_url: https://github.com/WindingDuke77/amethyst-arcade-wiki
 repo_name: Suggest a change
 edit_uri: ""
@@ -88,4 +88,14 @@ nav:
       - Cosmetics: rogue-roller/cosmetics.md
       - Store: rogue-roller/store.md
       - Biomes: rogue-roller/biomes.md
+  - Chezz:
+      - chezz/index.md
+      - The basics: chezz/basics.md
+      - Pieces: chezz/pieces.md
+      - Game modes: chezz/modes.md
+      - Bots, puzzles and the range: chezz/bots.md
+      - Season, quests and mastery: chezz/progression.md
+      - Cosmetics and crates: chezz/cosmetics.md
+      - Badges: chezz/badges.md
+      - Store: chezz/store.md
   - Suggest a change: suggest-a-change.md

@@ -16,4 +16,4 @@ If you have a GitHub account, [open a suggestion](https://github.com/WindingDuke
 
 ## Numbers that look wrong
 
-The Rogue Roller pages are built from the game's own settings. If a number there doesn't match what you see in game, please still tell us: it usually means the text in the game needs fixing too.
+The Rogue Roller and Chezz pages are built from each game's own settings. If a number there doesn't match what you see in game, please still tell us: it usually means the text in the game needs fixing too.
