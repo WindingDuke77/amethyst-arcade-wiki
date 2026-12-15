@@ -23,8 +23,9 @@ its far rank.
 
 ## Wildcard
 
-Every match draws a **twist** that sets both armies. Both sides get the same army, file for file. Castling works only
-if a King and a Rook happen to start on their usual squares.
+Every match draws a **twist** that sets both armies. Both sides get the same army, file for file. Castling follows
+the [Chess960 rules](pieces.md#castling), so the King can castle with the nearest Rook on either side wherever they
+start.
 
 | Twist | The armies |
 | --- | --- |

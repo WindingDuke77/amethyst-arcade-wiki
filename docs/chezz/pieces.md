@@ -34,10 +34,16 @@ board. On a controller, Y arms it.
 
 ## Castling
 
-Castling works as in chess and takes your whole turn. While your King and a Rook have never been flung, both still
-stand upright near their start squares and nothing stands between them, aim the King straight at that Rook. The Rook
-lights up gold and the hint says *release to castle*. Let go and the two slide to their castled squares. As in
-chess, you can't castle out of check, through a square an enemy attacks, or onto one: then the Rook doesn't light up.
+Castling takes your whole turn and works as in chess, both short (O-O, toward the h file) and long (O-O-O, toward
+the a file). While your King and the nearest Rook on that side have never been flung, both still stand upright near
+their start squares and nothing stands on the squares they cross, aim the King straight at that Rook. The Rook
+lights up gold and the hint says *release to castle*. Let go and the two slide to their castled squares: the King to
+g and the Rook to f for a short castle, the King to c and the Rook to d for a long one. As in chess, you can't castle
+out of check, through a square an enemy attacks, or onto one: then the Rook doesn't light up. A piece that
+[Rumble](modes.md#rumble) adds during the match never castles.
+
+Castling follows the Chess960 rules, so it also works when the King and Rooks start somewhere else, as in Wildcard's
+Mashup twist: the King castles with the nearest Rook on that side and lands on the same squares.
 
 ## Promotion
 
