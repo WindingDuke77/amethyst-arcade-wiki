@@ -2,7 +2,7 @@
 
 # The basics
 
-<div class="rr-stats"><div class="rr-stat"><span class="rr-stat-value">50</span><span class="rr-stat-label">rolls to start a run</span></div><div class="rr-stat"><span class="rr-stat-value">1 to 6</span><span class="rr-stat-label">on a fresh die</span></div><div class="rr-stat"><span class="rr-stat-value">11</span><span class="rr-stat-label">rolls back at the first gate</span></div><div class="rr-stat"><span class="rr-stat-value">4</span><span class="rr-stat-label">shop tiers in a run</span></div><div class="rr-stat"><span class="rr-stat-value">44</span><span class="rr-stat-label">Spark fills the meter</span></div><div class="rr-stat"><span class="rr-stat-value">250+</span><span class="rr-stat-label">Stardust every ascension pays</span></div></div>
+<div class="rr-stats"><div class="rr-stat"><span class="rr-stat-value">50</span><span class="rr-stat-label">rolls to start a run</span></div><div class="rr-stat"><span class="rr-stat-value">1 to 6</span><span class="rr-stat-label">on a fresh die</span></div><div class="rr-stat"><span class="rr-stat-value">11</span><span class="rr-stat-label">rolls back at the first gate</span></div><div class="rr-stat"><span class="rr-stat-value">5</span><span class="rr-stat-label">shop tiers in a run</span></div><div class="rr-stat"><span class="rr-stat-value">44</span><span class="rr-stat-label">Spark fills the meter</span></div><div class="rr-stat"><span class="rr-stat-value">250+</span><span class="rr-stat-label">Stardust every ascension pays</span></div></div>
 
 <div class="rr-banner"><img src="../../assets/rogue-roller/run.jpg" alt="A Rogue Roller run with the Ult shop open"></div>
 
@@ -102,6 +102,7 @@ The shop sells [upgrade cards](shop-upgrades.md) for points. Cards only last for
 | Advanced | 6 | 100 points | 1 to 2 |
 | Elite | 9 | 2,000 points | 1 to 3 |
 | Ult | 9 | 6,750 points | 2 to 4 |
+| Penultimate | 9 | 71,680 points | 3 to 5 |
 
 - A card costs more each time you buy it again: its base price times the copy number to the power of 3.
 - Cards that multiply your roll use the power of 6 instead, so their repeats get expensive fast.
@@ -191,7 +192,7 @@ When a run ends, your score turns into meta points. Spend them on the [meta tree
 - Points your tree hands you for free don't count: 0.7 points come off your score for every meta point the levels you own cost at today's prices, kept levels and ascension nodes included.
 - Past 500 meta a run, before any bonus, a higher score still pays more, but much more slowly.
 - Alchemist in the tree adds 25% per level. Each of the first 5 ascensions adds 50%; after that each ascension adds a little less than the one before (23% for your 6th), reaching x5.5 at 25 and about x6.4 at 50, with no cap. The Alchemist and ascension bonuses multiply together and the result is rounded down.
-- Every run then pays **x2**. The Double Meta [pass](store.md) doubles that again, and so does Rebound for the first 5 runs after an ascension from 10 on.
+- Every run then pays **x2**. The Double Meta [pass](store.md) doubles that again, and so does Rebound for the first 5 runs after an ascension.
 - A [challenge](challenges.md) or [Daily Run](challenges.md#the-daily-run) pays x1.5 on top, and a run with a friend in your server pays 10% more (see [playing with friends](#playing-with-friends)).
 - Your [daily tasks](daily-challenges.md) and Tithe and Magpie [forge](forge.md) faces are paid on top. Alchemist and Double Meta never raise them, but your ascension multiplier does.
 
@@ -209,13 +210,13 @@ What a score pays with an empty tree, no ascensions and no passes:
 
 ## Ascension
 
-Own every level of every meta tree node open to you (except Undertow, which is optional and never needed to ascend) and you can ascend, as many times as you like. Levels you [kept](#keeping-levels) count as owned. Ascending trades your tree and your banked meta for Stardust, and you climb the tree again from the start, less any levels you kept.
+Own every level of every meta tree node open to you (except Undertow, Stella's Blessing and Endless, which are optional and never needed to ascend) and you can ascend, as many times as you like. Levels you [kept](#keeping-levels) count as owned. Ascending trades your tree and your banked meta for Stardust, and you climb the tree again from the start, less any levels you kept.
 
 Once you have ascended 5 times, every ascension after that also needs a fee banked first. It spends **13,000 banked meta** on top of the whole tree at 5 ascensions, and **3.6% more** each ascension after that, rounded to the nearest 100, up to **200,000** (26,400 at 25 and 63,800 at 50). That meta pays no Stardust; meta you bank above it still does.
 
 - Each of the first 5 ascensions gives you **50% more meta from every run** for good, up to **3.5x** at 5 ascensions. After that each ascension adds a little less than the one before, starting at **23% more** for your 6th and reaching **5.5x** at 25 ascensions and about **6.4x** at 50, with no cap. Every ascension also pays Stardust.
-- **Rebound:** from 10 ascensions on, the first **5 runs** after each ascension pay **x2 meta**, so climbing the tree again goes faster. It stacks with Double Meta, and a run you leave before the first roll gives its Rebound back.
-- Ascensions 1, 2, 3, 4, 5, 10, 25 and 50 each open more [meta tree nodes](meta-tree.md#ascension-nodes), with abilities that change how a run plays.
+- **Rebound:** the first **5 runs** after each ascension pay **x2 meta**, so climbing the tree again goes faster. It stacks with Double Meta, and a run you leave before the first roll gives its Rebound back.
+- Ascensions 1, 2, 3, 4, 5, 10, 25, 50 and 100 each open more [meta tree nodes](meta-tree.md#ascension-nodes), with abilities that change how a run plays.
 - The first 5 ascensions each earn a [dice skin](cosmetics.md).
 - Ascending never takes your Stardust, [perks](ascension-perks.md), start grant sockets, kept levels, skins, badges, passes or forge cards.
 
@@ -235,7 +236,7 @@ What an ascension pays with every node open to you bought, the fee banked and no
 
 | Ascensions done | Meta in the tree | Meta fee | Stardust |
 | --- | --- | --- | --- |
-| 0 | 4,268 | - | 303 |
+| 0 | 4,268 | - | 900 |
 | 1 | 32,118 | - | 1,371 |
 | 2 | 54,468 | - | 1,734 |
 | 3 | 69,268 | - | 1,974 |
@@ -244,6 +245,7 @@ What an ascension pays with every node open to you bought, the fee banked and no
 | 10 | 134,167 | 15,500 | 4,030 |
 | 25 | 177,467 | 26,400 | 5,287 |
 | 50 | 263,467 | 63,800 | 8,600 |
+| 100 | 416,417 | 200,000 | 12,520 |
 
 ### Keeping levels
 
@@ -272,4 +274,4 @@ There are three [daily tasks](daily-challenges.md) a day, an easy, a medium and 
 - **Welcome back gift:** once you have played a run, staying away for 3 or more days (counted in UTC) makes your next join pay a one time meta gift: 300 times your [daily task band](daily-challenges.md#bands), times your ascension multiplier. Before that multiplier it is 150 on Fresh, 300 on Growing, 600 on Full Tree and 900 on Ascended.
 - **Streak reminder:** with a [daily task streak](daily-challenges.md#pay-and-the-streak) of 2 or more, a Roblox notification about 20 hours after you leave reminds you to play that day and keep it. You get at most one a day, none once you have played that day, and only if you allow notifications from the game.
 
-<p class="wiki-version">Numbers on this page match Rogue Roller version 4.0.0.</p>
+<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.0.</p>

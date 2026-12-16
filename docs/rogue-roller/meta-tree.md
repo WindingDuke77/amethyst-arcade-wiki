@@ -2,12 +2,12 @@
 
 # Meta tree
 
-<div class="rr-stats"><div class="rr-stat"><span class="rr-stat-value">41</span><span class="rr-stat-label">nodes in the base tree</span></div><div class="rr-stat"><span class="rr-stat-value">72</span><span class="rr-stat-label">levels to buy</span></div><div class="rr-stat"><span class="rr-stat-value">4,268</span><span class="rr-stat-label">meta for the whole tree</span></div><div class="rr-stat"><span class="rr-stat-value">61</span><span class="rr-stat-label">ascension nodes</span></div></div>
+<div class="rr-stats"><div class="rr-stat"><span class="rr-stat-value">41</span><span class="rr-stat-label">nodes in the base tree</span></div><div class="rr-stat"><span class="rr-stat-value">72</span><span class="rr-stat-label">levels to buy</span></div><div class="rr-stat"><span class="rr-stat-value">4,268</span><span class="rr-stat-label">meta for the whole tree</span></div><div class="rr-stat"><span class="rr-stat-value">67</span><span class="rr-stat-label">ascension nodes</span></div></div>
 
 Meta points buy permanent upgrades that help every run. Each node needs the node before it, starting from Awakening.
 
 - The tree only shows nodes up to 3 steps from what you own, so there is more to find as it grows.
-- **BUY ALL**, over the node card, buys every level you can afford in one go, cheapest first, and never a node whose parent you do not own yet or whose ascension has not opened. It also skips Undertow, which is optional: buy it yourself. A confirm shows how many levels it buys and your meta before and after. On a controller it is LB.
+- **BUY ALL**, over the node card, buys every level you can afford in one go, cheapest first, and never a node whose parent you do not own yet or whose ascension has not opened. It also skips Undertow, Stella's Blessing and Endless, which are optional: buy them yourself. A confirm shows how many levels it buys and your meta before and after. On a controller it is LB.
 - Buying, respecs, ascending and keeping levels wait while a run is live or [saved](basics.md#save-and-quit), because they would change that run.
 - You get one free respec every 24 hours, which refunds what you spent. After that, a Meta Tree Respec from the [store](store.md) works whenever you have no run going or saved, and the Free Respec pass or Roblox Premium removes the wait.
 - Once you have ascended 5 times, Stardust can keep base tree levels for good: see [keeping levels](basics.md#keeping-levels).
@@ -120,6 +120,12 @@ flowchart LR
     n_tachyon["☄️ Tachyon"]
     n_aeroflare["🕊️ Aeroflare"]
     n_undertow["🌊 Undertow"]
+    n_transcendence["🌠 Transcendence"]
+    n_stellasBlessing["👼 Stella's Blessing"]
+    n_insurgence["⚔️ Insurgence"]
+    n_reincarnation["🔄 Reincarnation"]
+    n_collapse["💥 Collapse"]
+    n_endless["🌌 Endless"]
     n_awaken --> n_loadedDice
     n_loadedDice --> n_extraFuel
     n_extraFuel --> n_sixthBlessing
@@ -221,8 +227,14 @@ flowchart LR
     n_bigBang --> n_tachyon
     n_lumentide --> n_aeroflare
     n_nighttide --> n_undertow
+    n_ironStar --> n_transcendence
+    n_tachyon --> n_stellasBlessing
+    n_largerDice --> n_insurgence
+    n_singularity --> n_reincarnation
+    n_bigBang --> n_collapse
+    n_collapse --> n_endless
     classDef ascend stroke-dasharray: 5 5
-    class n_echo,n_reverb,n_aftershock,n_octave,n_starCharter,n_stargazer,n_secondWind,n_chorus,n_zenith,n_summit,n_foothold,n_highGround,n_peak,n_eventide,n_deepNight,n_nightWatch,n_shadowBank,n_nocturne,n_meridian,n_highNoon,n_daylong,n_sunburst,n_afterglow,n_apex,n_motherlode,n_goldLeaf,n_midas,n_kingsRansom,n_treasureMap,n_forecast,n_thundering,n_permafrost,n_kindlingWind,n_nightshade,n_canopy,n_longExposure,n_stormchaser,n_starfall,n_solarWind,n_constellation,n_pulsar,n_quasar,n_nebula,n_bigBang,n_eventHorizon,n_singularity,n_reform,n_luckyStar,n_letItRide,n_flashSale,n_largerDice,n_goldenGates,n_starCluster,n_dynamo,n_lumentide,n_nighttide,n_goldenJustice,n_ironStar,n_tachyon,n_aeroflare,n_undertow ascend
+    class n_echo,n_reverb,n_aftershock,n_octave,n_starCharter,n_stargazer,n_secondWind,n_chorus,n_zenith,n_summit,n_foothold,n_highGround,n_peak,n_eventide,n_deepNight,n_nightWatch,n_shadowBank,n_nocturne,n_meridian,n_highNoon,n_daylong,n_sunburst,n_afterglow,n_apex,n_motherlode,n_goldLeaf,n_midas,n_kingsRansom,n_treasureMap,n_forecast,n_thundering,n_permafrost,n_kindlingWind,n_nightshade,n_canopy,n_longExposure,n_stormchaser,n_starfall,n_solarWind,n_constellation,n_pulsar,n_quasar,n_nebula,n_bigBang,n_eventHorizon,n_singularity,n_reform,n_luckyStar,n_letItRide,n_flashSale,n_largerDice,n_goldenGates,n_starCluster,n_dynamo,n_lumentide,n_nighttide,n_goldenJustice,n_ironStar,n_tachyon,n_aeroflare,n_undertow,n_transcendence,n_stellasBlessing,n_insurgence,n_reincarnation,n_collapse,n_endless ascend
 ```
 
 ## Base tree
@@ -275,7 +287,7 @@ Card colours show which branch of the tree a node sits on.
 
 ## Ascension nodes
 
-Ascensions 1, 2, 3, 4, 5, 10, 25 and 50 each open more nodes, hanging off nodes you already own, including abilities that change how a run plays. Each set opens after that many ascensions and must be finished before the next ascension, except Undertow, which is optional and never needed to ascend. Star Charter, Astrolabe, Zodiac, Nebula and Singularity pay [Stardust](basics.md#stardust) when you ascend rather than helping a run.
+Ascensions 1, 2, 3, 4, 5, 10, 25, 50 and 100 each open more nodes, hanging off nodes you already own, including abilities that change how a run plays. Each set opens after that many ascensions and must be finished before the next ascension, except Undertow, Stella's Blessing and Endless, which are optional and never needed to ascend. Star Charter, Astrolabe, Zodiac, Nebula and Singularity pay [Stardust](basics.md#stardust) when you ascend rather than helping a run.
 
 ### Ascension 1
 
@@ -370,5 +382,15 @@ Ascensions 1, 2, 3, 4, 5, 10, 25 and 50 each open more nodes, hanging off nodes 
 <div class="rr-card " style="--ring: #ec4899"><div class="rr-card-head"><img class="rr-art rr-art--icon" src="../../assets/rogue-roller/icons/meta/aeroflare.png" alt="" loading="lazy"><div class="rr-card-title"><strong>Aeroflare</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #ec4899">Ascension 50</span><span class="rr-tag rr-tag--plain">Needs Lumentide</span><span class="rr-tag rr-tag--plain">1 level</span></div></div></div><p class="rr-card-body">After a light landing, your next roll moves 1.1x as far.</p><div class="rr-card-foot"><span class="rr-price"><small>Lv 1</small><b>10,000</b></span></div></div>
 <div class="rr-card " style="--ring: #ec4899"><div class="rr-card-head"><img class="rr-art rr-art--icon" src="../../assets/rogue-roller/icons/meta/undertow.png" alt="" loading="lazy"><div class="rr-card-title"><strong>Undertow</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #ec4899">Ascension 50</span><span class="rr-tag rr-tag--plain">Needs Nighttide</span><span class="rr-tag rr-tag--plain">1 level</span></div></div></div><p class="rr-card-body">After a dark landing your next roll moves 0.75x as far but banks +0.2x, up to +3x, paid on your next light landing or the first roll after the next gate. Not needed to ascend.</p><div class="rr-card-foot"><span class="rr-price"><small>Lv 1</small><b>10,000</b></span></div></div>
 </div>
+### Ascension 100
 
-<p class="wiki-version">Numbers on this page match Rogue Roller version 4.0.0.</p>
+<div class="rr-grid ">
+<div class="rr-card " style="--ring: #ec4899"><div class="rr-card-head"><img class="rr-art rr-art--icon" src="../../assets/rogue-roller/icons/meta/transcendence.png" alt="" loading="lazy"><div class="rr-card-title"><strong>Transcendence</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #ec4899">Ascension 100</span><span class="rr-tag rr-tag--plain">Needs Iron Star</span><span class="rr-tag rr-tag--plain">10 levels</span></div></div></div><p class="rr-card-body">Every biome gate pays +2,000 points and +1 roll, per level. The rolls shrink with every gate and with a long die, like all gate rolls.</p><div class="rr-card-foot"><span class="rr-price"><small>Lv 1</small><b>1,975</b></span><span class="rr-price"><small>Lv 2</small><b>1,975</b></span><span class="rr-price"><small>Lv 3</small><b>1,975</b></span><span class="rr-price"><small>Lv 4</small><b>1,975</b></span><span class="rr-price"><small>Lv 5</small><b>1,975</b></span><span class="rr-price"><small>Lv 6</small><b>1,975</b></span><span class="rr-price"><small>Lv 7</small><b>1,975</b></span><span class="rr-price"><small>Lv 8</small><b>1,975</b></span><span class="rr-price"><small>Lv 9</small><b>1,975</b></span><span class="rr-price"><small>Lv 10</small><b>1,975</b></span><span class="rr-price"><small>Total</small><b>19,750</b></span></div></div>
+<div class="rr-card " style="--ring: #ec4899"><div class="rr-card-head"><img class="rr-art rr-art--icon" src="../../assets/rogue-roller/icons/meta/stellasBlessing.png" alt="" loading="lazy"><div class="rr-card-title"><strong>Stella's Blessing</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #ec4899">Ascension 100</span><span class="rr-tag rr-tag--plain">Needs Tachyon</span><span class="rr-tag rr-tag--plain">1 level</span></div></div></div><p class="rr-card-body">Divine perks can appear at gates. Not needed to ascend.</p><div class="rr-card-foot"><span class="rr-price"><small>Lv 1</small><b>100,000</b></span></div></div>
+<div class="rr-card " style="--ring: #ec4899"><div class="rr-card-head"><img class="rr-art rr-art--icon" src="../../assets/rogue-roller/icons/meta/insurgence.png" alt="" loading="lazy"><div class="rr-card-title"><strong>Insurgence</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #ec4899">Ascension 100</span><span class="rr-tag rr-tag--plain">Needs Larger Dice</span><span class="rr-tag rr-tag--plain">10 levels</span></div></div></div><p class="rr-card-body">Every side of your die rolls +1 higher, per level.</p><div class="rr-card-foot"><span class="rr-price"><small>Lv 1</small><b>1,000</b></span><span class="rr-price"><small>Lv 2</small><b>1,000</b></span><span class="rr-price"><small>Lv 3</small><b>1,000</b></span><span class="rr-price"><small>Lv 4</small><b>1,000</b></span><span class="rr-price"><small>Lv 5</small><b>1,000</b></span><span class="rr-price"><small>Lv 6</small><b>1,000</b></span><span class="rr-price"><small>Lv 7</small><b>1,000</b></span><span class="rr-price"><small>Lv 8</small><b>1,000</b></span><span class="rr-price"><small>Lv 9</small><b>1,000</b></span><span class="rr-price"><small>Lv 10</small><b>1,000</b></span><span class="rr-price"><small>Total</small><b>10,000</b></span></div></div>
+<div class="rr-card " style="--ring: #ec4899"><div class="rr-card-head"><img class="rr-art rr-art--icon" src="../../assets/rogue-roller/icons/meta/reincarnation.png" alt="" loading="lazy"><div class="rr-card-title"><strong>Reincarnation</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #ec4899">Ascension 100</span><span class="rr-tag rr-tag--plain">Needs Singularity</span><span class="rr-tag rr-tag--plain">10 levels</span></div></div></div><p class="rr-card-body">Ascending turns your meta into 3% more Stardust and pays +100 Stardust, per level.</p><div class="rr-card-foot"><span class="rr-price"><small>Lv 1</small><b>1,220</b></span><span class="rr-price"><small>Lv 2</small><b>1,220</b></span><span class="rr-price"><small>Lv 3</small><b>1,220</b></span><span class="rr-price"><small>Lv 4</small><b>1,220</b></span><span class="rr-price"><small>Lv 5</small><b>1,220</b></span><span class="rr-price"><small>Lv 6</small><b>1,220</b></span><span class="rr-price"><small>Lv 7</small><b>1,220</b></span><span class="rr-price"><small>Lv 8</small><b>1,220</b></span><span class="rr-price"><small>Lv 9</small><b>1,220</b></span><span class="rr-price"><small>Lv 10</small><b>1,220</b></span><span class="rr-price"><small>Total</small><b>12,200</b></span></div></div>
+<div class="rr-card " style="--ring: #ec4899"><div class="rr-card-head"><img class="rr-art rr-art--icon" src="../../assets/rogue-roller/icons/meta/collapse.png" alt="" loading="lazy"><div class="rr-card-title"><strong>Collapse</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #ec4899">Ascension 100</span><span class="rr-tag rr-tag--plain">Needs Big Bang</span><span class="rr-tag rr-tag--plain">5 levels</span></div></div></div><p class="rr-card-body">Every tile is worth +6 more from the start, per level.</p><div class="rr-card-foot"><span class="rr-price"><small>Lv 1</small><b>2,200</b></span><span class="rr-price"><small>Lv 2</small><b>2,200</b></span><span class="rr-price"><small>Lv 3</small><b>2,200</b></span><span class="rr-price"><small>Lv 4</small><b>2,200</b></span><span class="rr-price"><small>Lv 5</small><b>2,200</b></span><span class="rr-price"><small>Total</small><b>11,000</b></span></div></div>
+<div class="rr-card " style="--ring: #ec4899"><div class="rr-card-head"><img class="rr-art rr-art--icon" src="../../assets/rogue-roller/icons/meta/endless.png" alt="" loading="lazy"><div class="rr-card-title"><strong>Endless</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #ec4899">Ascension 100</span><span class="rr-tag rr-tag--plain">Needs Collapse</span><span class="rr-tag rr-tag--plain">No top level</span></div></div></div><p class="rr-card-body">Every roll pays +1% more, per level. It has no top level. Not needed to ascend.</p><div class="rr-card-foot"><span class="rr-price"><small>Lv 1</small><b>100</b></span><span class="rr-price"><small>Each level after</small><b>10% more</b></span></div></div>
+</div>
+
+<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.0.</p>

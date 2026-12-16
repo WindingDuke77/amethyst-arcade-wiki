@@ -106,4 +106,4 @@ Weather can strike in every run. Each roll has a **3%** chance to start the good
 <div class="rr-card " style="--ring: #ec4899"><div class="rr-card-head"><img class="rr-art rr-art--icon" src="../../assets/rogue-roller/icons/climate/static.png" alt="" loading="lazy"><div class="rr-card-title"><strong>Static</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #ec4899">Dreamlike</span></div></div></div><p class="rr-card-body">Light and dark tiles lose their + point bonuses.</p></div>
 </div>
 
-<p class="wiki-version">Numbers on this page match Rogue Roller version 4.0.0.</p>
+<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.0.</p>

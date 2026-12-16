@@ -41,6 +41,56 @@ Targets are in medal order: Clear / Bronze / Silver / Gold / Platinum.
 | 🪫 Out Of Fuel | You start with 165 rolls. Nothing refuels: no gate rolls, no Spark rolls, no Refuel, no Fresh Legs, no Sixth Sense. | tiles | 1,500 / 3,000 / 6,000 / 9,000 / 25,000 | Reserve Tank |
 | 🚫 Perk Hater | Biome gates deal no perk cards. The refuel still pays. | points | 10,000,000 / 25,000,000 / 125,000,000 / 625,000,000 / 3,125,000,000 | Lone Wolf |
 
+## Custom Challenges
+
+The **CUSTOM CHALLENGE** card at the top of the page lets you build your own challenge out of the [boss debuffs](bosses.md#debuffs). They last the whole run.
+
+- Every debuff has a level, and your **modifier level** is their total. Some can be stacked, and each stack adds its level again.
+- Each level adds **0.33% meta** to the run, so level 100 pays 33% more.
+- One board ranks players by the highest level at which they scored **10,000,000 points**. The card shows your best level and your place.
+- A Custom Challenge never goes on the main leaderboards, and never meets a [boss road](bosses.md). Your [Fate](fates.md) does ride along.
+- Price Hike, Loan Shark, All The Bad Stuff and Skill Issue can only be picked here.
+
+| Tier | Debuff | What it does | Level | Most stacks |
+| --- | --- | --- | --- | --- |
+| 1 | 🏜️ Drought | Points halved | 25 | 1 |
+| 1 | ⏳ Quicksand | Move half as far | 25 | 1 |
+| 1 | ⛈️ Bad Day | Only bad weather, more often | 12.5 | 1 |
+| 1 | 🚫 No Gold | Gold tiles pay nothing | 12.5 | 1 |
+| 1 | ⬛ No Tiles | Only gold tiles pay | 17.5 | 1 |
+| 1 | 🧽 Sponge | Points -15% | 5 | 10 |
+| 1 | 🥾 Mud | Move 10% less | 3.5 | 5 |
+| 1 | 🔌 Powerless | Forge faces -5% | 3.5 | 10 |
+| 1 | 🪞 Reflective | Twilight, Mirror and Fixed Odds | 10 | 1 |
+| 1 | 🐈 Unlucky 13 | Every 13th roll pays nothing | 12.5 | 1 |
+| 2 | ⚙️ Rust | Move 25% less, can get stuck | 30 | 1 |
+| 2 | 💸 Taxed | Lose all points halfway | 30 | 1 |
+| 2 | 🚪 Unwelcomed | Rolls cost double | 27.5 | 1 |
+| 2 | 💧 Drained | Lose 5% of points a roll | 27.5 | 1 |
+| 2 | 🔒 Blocked | 2 faces fail each roll | 25 | 1 |
+| 2 | ⛽ Tank Leak | Rolls cost 1 more | 25 | 1 |
+| 2 | 📉 Long Haul | Points shrink with distance | 25 | 1 |
+| 2 | 🎣 Phishing Scam | Buying can cost extra | 20 | 1 |
+| 3 | 🔪 Slasher | Half points and moves, double prices | 37.5 | 1 |
+| 3 | 🌧️ Plain Unlucky | Good chances -15% | 30 | 1 |
+| 3 | 🍂 Decay | Rolls cost 10% more | 28 | 1 |
+| 3 | ☄️ Impact | First tile pays -2x | 28 | 1 |
+| 3 | 👹 Troll | Sides swap every roll | 22 | 1 |
+| 3 | 📈 Price Hike | Shop prices +2.5% every gate | 32.5 | 1 |
+| 3 | 🦈 Loan Shark | Earn less than last road: no gate rolls | 26 | 1 |
+| 4 | 🔢 Primed | Only prime numbers count | 50 | 1 |
+| 4 | 🌀 Instability | Rolls pay -0.5x to 2x | 45 | 1 |
+| 4 | ⚔️ Violence | Worse for every debuff | 42.5 | 1 |
+| 4 | 🐍 Jörmungandr | Rolls can cost 3x | 45 | 1 |
+| 4 | 🔃 Tileflip | Moves can halve | 45 | 1 |
+| 5 | 🙏 I'm Sorry | Points ÷4, half moves, weak Forge | 110 | 1 |
+| 5 | ⏰ Ultimatum | 5 odd faces cost 10 rolls | 100 | 1 |
+| 5 | 🛒 Not Luck Based | 1 card a board, dear refreshes | 95 | 1 |
+| 5 | 🌑 Oblivion | 5 faces pay nothing | 110 | 1 |
+| 5 | 🍀 Lucky Break | Nothing happens | 0 | 1 |
+| 5 | ☠️ All The Bad Stuff | Every tier 1 and 2 debuff but No Tiles | 100 | 1 |
+| 5 | 🌩️ Skill Issue | All bad weather, half moves, half pay | 90 | 1 |
+
 ## The Daily Run
 
 The **Daily Run** card on the Challenges page starts a run with one kit for everyone that UTC day: a meta tree bought with 50% of the base tree's price, and a forge die, both built around the day's theme.
@@ -60,4 +110,4 @@ When a day closes at 00:00 UTC, its top 10 win meta, paid on their next join wit
 | #2 to #3 | 600 meta |
 | #4 to #10 | 300 meta |
 
-<p class="wiki-version">Numbers on this page match Rogue Roller version 4.0.0.</p>
+<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.0.</p>

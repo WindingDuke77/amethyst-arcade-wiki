@@ -22,7 +22,7 @@ A run pays meta when it ends. SAVE & QUIT and leaving the game pay what the run 
 7. **Round down.**
 8. **Every run.** Multiply by **2**. Challenges and Daily Runs get this too.
 9. **Double Meta.** The [pass](store.md) doubles the result.
-10. **Rebound.** For the first 5 runs after an ascension from 10 on, the result is multiplied by 2 again.
+10. **Rebound.** For the first 5 runs after an ascension, the result is multiplied by 2 again.
 11. **Challenge or Daily Run.** A [challenge](challenges.md) or [Daily Run](challenges.md#the-daily-run) multiplies by 1.5, then rounds down.
 12. **Friend.** A run that had a [friend in your server](basics.md#playing-with-friends) multiplies by 1.1, then rounds down.
 
@@ -96,6 +96,7 @@ The floor and multiplier with the whole tree bought. The first points of a run, 
 | 10 | 134,167 | 93,916.9 | x 4.36 |
 | 25 | 177,467 | 124,226.9 | x 5.5 |
 | 50 | 263,467 | 184,426.9 | x 6.36 |
+| 100 | 416,417 | 291,491.9 | x 7.22 |
 
 ### Daily Run prizes
 
@@ -116,7 +117,7 @@ prize = round(base x boost x ascension multiplier)
 
 ## Stardust from ascending
 
-You can [ascend](basics.md#ascension) when you own every level of every node open to you, except Undertow, which is optional and never needed to ascend (levels you kept count), no run is live or saved, and, once you have ascended 5 times, the fee is banked. The ASCEND window shows this same sum as a receipt before you confirm.
+You can [ascend](basics.md#ascension) when you own every level of every node open to you, except Undertow, Stella's Blessing and Endless, which are optional and never needed to ascend (levels you kept count), no run is live or saved, and, once you have ascended 5 times, the fee is banked. The ASCEND window shows this same sum as a receipt before you confirm.
 
 ### Step by step
 
@@ -162,7 +163,7 @@ What an ascension pays with every node open to you bought and no catch up. "Only
 
 | Ascensions done | Meta fee | Meta in the tree | Share | Flat | Only the fee | 10,000 more banked | Whole base tree kept |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 0 | - | 4,268 | 0% | 0 | 303 | 428 | - |
+| 0 | - | 4,268 | 0% | 0 | 900 | 900 | - |
 | 1 | - | 32,118 | 30% | 600 | 1,371 | 1,533 | - |
 | 2 | - | 54,468 | 30% | 600 | 1,734 | 1,896 | - |
 | 3 | - | 69,268 | 30% | 600 | 1,974 | 2,137 | - |
@@ -171,9 +172,10 @@ What an ascension pays with every node open to you bought and no catch up. "Only
 | 10 | 15,500 | 134,167 | 30% | 1,600 | 4,030 | 4,192 | 3,959 |
 | 25 | 26,400 | 177,467 | 55% | 1,600 | 5,287 | 5,481 | 5,204 |
 | 50 | 63,800 | 263,467 | 105% | 1,600 | 8,600 | 8,856 | 8,489 |
+| 100 | 200,000 | 416,417 | 105% | 1,600 | 12,520 | 12,776 | 12,409 |
 
 ### Keeping a level
 
 [Keeping a level](basics.md#keeping-levels) for good costs **500 Stardust + 10 x the level's meta price**, rounded up. A kept level leaves the meta traded in, so it pays no Stardust when you ascend, but it still counts toward the floor a run must pass.
 
-<p class="wiki-version">Numbers on this page match Rogue Roller version 4.0.0.</p>
+<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.0.</p>
