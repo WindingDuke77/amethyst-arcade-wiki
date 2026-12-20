@@ -110,4 +110,4 @@ Dealt in the Penultimate shop. Only a run holding the [Divine perk](gate-perks.m
 <div class="rr-card " style="--ring: #8b5cf6"><div class="rr-card-head"><img class="rr-art rr-art--icon" src="../../assets/rogue-roller/icons/upgrades/allSides5.png" alt="" loading="lazy"><div class="rr-card-title"><strong>All Sides +5</strong><div class="rr-tags"><span class="rr-tag">Tier 5</span><span class="rr-tag" style="--ring: #f97316">Steep repeats</span></div></div></div><p class="rr-card-body">Every dice side rolls +5 higher.</p><div class="rr-card-foot"><span class="rr-price"><small>1st</small><b>50,000,000</b></span><span class="rr-price"><small>2nd</small><b>3,200,000,000</b></span><span class="rr-price"><small>3rd</small><b>36,450,000,000</b></span></div></div>
 </div>
 
-<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.0.</p>
+<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.1.</p>
