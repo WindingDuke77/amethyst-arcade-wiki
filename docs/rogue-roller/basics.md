@@ -50,8 +50,8 @@ New players get 6 **Getting started** goals in place of the [daily tasks](daily-
 | 2 | 👣 Reach tile 300 in one run. | 150 |
 | 3 | 🚪 Cross a biome gate. | 200 |
 | 4 | 🌱 Buy a node in the meta tree. | 250 |
-| 5 | 🎲 Play 3 runs. | 300 |
-| 6 | 🏔️ Reach tile 1,000 in one run. | 500 |
+| 5 | 🏔️ Reach tile 1,000 in one run. | 500 |
+| 6 | 🎲 Play 3 runs. | 300 |
 
 - The 6 goals pay **1,500 meta** in all.
 - A goal counts everything you have done so far, so one you have already done is ready to claim as soon as it shows.
@@ -68,8 +68,8 @@ Some of the game opens after a number of runs. A run counts once, when it ends o
 | Rollodex | 1 run | A log of everything you find: perks, upgrades, forge cards, biomes, weather, creatures and badges. Fill a tab to win its title. |
 | [Challenges and the Daily Run](challenges.md) | 1 run | Runs with their own rules and medals, and a Daily Run with one kit for everyone. |
 | [Leaderboard](#leaderboards) | 1 run | Top scores and longest runs, all time and this week. |
-| Stats | 3 runs | Your records, lifetime totals, how you play and your last ten runs. |
-| [Forge](forge.md) | 5 runs | Meta buys crates of effects for the faces of your die. |
+| [Forge](forge.md) | 3 runs | Meta buys crates of effects for the faces of your die. |
+| Stats | 4 runs | Your records, lifetime totals, how you play and your last ten runs. |
 | [Sandbox](#sandbox) | 5 runs | Practice runs with any build made from what you already own. They earn nothing. |
 
 Anyone who had already used the Forge (opened a crate, or has a card in the bag or on a face) keeps it, and anyone who owns Sandbox keeps that too.
@@ -274,4 +274,4 @@ There are three [daily tasks](daily-challenges.md) a day, an easy, a medium and 
 - **Welcome back gift:** once you have played a run, staying away for 3 or more days (counted in UTC) makes your next join pay a one time meta gift: 300 times your [daily task band](daily-challenges.md#bands), times your ascension multiplier. Before that multiplier it is 150 on Fresh, 300 on Growing, 600 on Full Tree and 900 on Ascended.
 - **Streak reminder:** with a [daily task streak](daily-challenges.md#pay-and-the-streak) of 2 or more, a Roblox notification about 20 hours after you leave reminds you to play that day and keep it. You get at most one a day, none once you have played that day, and only if you allow notifications from the game.
 
-<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.1.</p>
+<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.2.</p>

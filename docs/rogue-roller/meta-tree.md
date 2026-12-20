@@ -393,4 +393,4 @@ Ascensions 1, 2, 3, 4, 5, 10, 25, 50 and 100 each open more nodes, hanging off n
 <div class="rr-card " style="--ring: #ec4899"><div class="rr-card-head"><img class="rr-art rr-art--icon" src="../../assets/rogue-roller/icons/meta/endless.png" alt="" loading="lazy"><div class="rr-card-title"><strong>Endless</strong><div class="rr-tags"><span class="rr-tag" style="--ring: #ec4899">Ascension 100</span><span class="rr-tag rr-tag--plain">Needs Collapse</span><span class="rr-tag rr-tag--plain">No top level</span></div></div></div><p class="rr-card-body">Every roll pays +1% more, per level. It has no top level. Not needed to ascend.</p><div class="rr-card-foot"><span class="rr-price"><small>Lv 1</small><b>100</b></span><span class="rr-price"><small>Each level after</small><b>10% more</b></span></div></div>
 </div>
 
-<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.1.</p>
+<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.2.</p>

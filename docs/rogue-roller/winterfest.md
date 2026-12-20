@@ -52,4 +52,4 @@ Skins, titles and perks from Presents are kept for good after Winterfest ends. T
 <div class="rr-card " style="--ring: #8b5cf6"><div class="rr-card-head"><img class="rr-art rr-art--icon" src="../../assets/rogue-roller/icons/perks/perkSnowdrift.png" alt="" loading="lazy"><div class="rr-card-title"><strong>Snowdrift</strong></div></div><p class="rr-card-body">Your run pays 2% more for every gate you have passed, up to double.</p></div>
 </div>
 
-<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.1.</p>
+<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.2.</p>

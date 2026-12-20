@@ -2,7 +2,7 @@
 
 # Forge
 
-The forge puts permanent effects on the faces of your die. Open crates with meta points to get effects, then choose a face to put one on. **Each face holds one effect**, so six faces means six choices. Cards [level up](#levels) as their face lands and when you merge copies into them. The forge opens after 5 runs (see [what opens as you play](basics.md#what-opens-as-you-play)). If you had already opened a crate, or have a card in your bag or on a face, it stays open for you.
+The forge puts permanent effects on the faces of your die. Open crates with meta points to get effects, then choose a face to put one on. **Each face holds one effect**, so six faces means six choices. Cards [level up](#levels) as their face lands and when you merge copies into them. The forge opens after 3 runs (see [what opens as you play](basics.md#what-opens-as-you-play)). If you had already opened a crate, or have a card in your bag or on a face, it stays open for you.
 
 ## Crates
 
@@ -251,4 +251,4 @@ Every time a Chaos face lands, it turns into one of these 41 effects and works e
 | Omni Shot | Mythic | 1.05% | 1, 2, 3, 4, 10, 20 |
 | Resonance | Mythic | 1.05% | 1, 2, 3, 4, 10, 20 |
 
-<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.1.</p>
+<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.2.</p>
