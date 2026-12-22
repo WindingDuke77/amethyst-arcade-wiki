@@ -74,4 +74,4 @@ Rogue Roller has **67 badges**. Each name links to the badge on Roblox.
 <div class="rr-card " style="--ring: #8b5cf6"><div class="rr-card-head"><img class="rr-art" src="../../assets/rogue-roller/badges/badge_quitesomepoints.png" alt="" loading="lazy"><div class="rr-card-title"><strong><a href="https://www.roblox.com/badges/1538216808005340">Quite Some Points</a></strong></div></div><p class="rr-card-body">Earn 1,000,000 meta points from runs.</p></div>
 </div>
 
-<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.2.</p>
+<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.3.</p>

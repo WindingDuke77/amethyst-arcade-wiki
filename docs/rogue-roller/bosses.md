@@ -88,4 +88,4 @@ The tier of a boss is drawn by how deep you are:
 | 5 | 🌑 Oblivion | 5 faces pay nothing |
 | 5 | 🍀 Lucky Break | Nothing happens |
 
-<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.2.</p>
+<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.3.</p>

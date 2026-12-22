@@ -42,4 +42,4 @@ Also bought once with Stardust.
 | ♻️ Recycler | Burn 3 shop cards free, gone for the run. Beat a tier 3 boss or harder for 1 more. Start with 10 fewer rolls and no points. | 45,000 Stardust |
 | 🕳️ Abyss Challenger | Points grow with distance, x1.75 at tile 10,000. Roads hold twice the events. Your most rolled face costs 1 more roll. | 192,133 Stardust |
 
-<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.2.</p>
+<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.3.</p>

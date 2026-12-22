@@ -251,4 +251,4 @@ Every time a Chaos face lands, it turns into one of these 41 effects and works e
 | Omni Shot | Mythic | 1.05% | 1, 2, 3, 4, 10, 20 |
 | Resonance | Mythic | 1.05% | 1, 2, 3, 4, 10, 20 |
 
-<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.2.</p>
+<p class="wiki-version">Numbers on this page match Rogue Roller version 4.1.3.</p>
